@@ -11,19 +11,22 @@ import * as validate from '@midwayjs/validate';
 import * as info from '@midwayjs/info';
 import * as orm from '@midwayjs/typeorm';
 import * as jwt from '@midwayjs/jwt';
-import * as view from '@midwayjs/view-nunjucks';
+import * as swagger from '@midwayjs/swagger';
 import { join } from 'path';
 
 @Configuration({
   detector: new CommonJSFileDetector(),
   imports: [
     koa,
-    view,
     validate,
     orm,
     jwt,
     {
       component: info,
+      enabledEnvironment: ['local'],
+    },
+    {
+      component: swagger,
       enabledEnvironment: ['local'],
     },
   ],

@@ -1,7 +1,9 @@
 import { Inject, Controller, Get, Query } from '@midwayjs/core';
 import { Context } from '@midwayjs/koa';
+import { ApiExcludeController } from '@midwayjs/swagger';
 import { UserService } from '../service/user.service';
 
+@ApiExcludeController()
 @Controller('/api')
 export class APIController {
   @Inject()

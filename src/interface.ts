@@ -1,5 +1,7 @@
 import { UserRole } from './constant/user.constant';
 
+import type {} from '@midwayjs/logger';
+
 /**
  * @description User-Service parameters
  */
@@ -22,32 +24,6 @@ export interface IUserProfile {
   status: number;
   createdAt: Date;
   updatedAt: Date;
-}
-
-export interface IWeatherOptions {
-  cityId: string;
-}
-
-export interface IWeatherResponse {
-  success: boolean;
-  message: string;
-  data: IWeatherInfoData;
-}
-
-export interface IWeatherInfoData {
-  weatherinfo: IWeatherInfo;
-}
-
-export interface IWeatherInfo {
-  city: string;
-  cityid: string;
-  temp: string;
-  WD: string;
-  WS: string;
-  SD: string;
-  AP: string;
-  njd: string;
-  WSE: string;
 }
 
 declare module '@midwayjs/koa' {

@@ -11,7 +11,12 @@ export class RegisterDTO {
   @Rule(RuleType.string().email().optional().allow('', null))
   email?: string;
 
-  @Rule(RuleType.string().pattern(/^1\d{10}$/).optional().allow('', null))
+  @Rule(
+    RuleType.string()
+      .pattern(/^1\d{10}$/)
+      .optional()
+      .allow('', null)
+  )
   phone?: string;
 }
 
@@ -27,7 +32,12 @@ export class UpdateProfileDTO {
   @Rule(RuleType.string().email().optional().allow('', null))
   email?: string;
 
-  @Rule(RuleType.string().pattern(/^1\d{10}$/).optional().allow('', null))
+  @Rule(
+    RuleType.string()
+      .pattern(/^1\d{10}$/)
+      .optional()
+      .allow('', null)
+  )
   phone?: string;
 }
 

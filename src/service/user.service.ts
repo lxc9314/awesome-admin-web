@@ -91,7 +91,10 @@ export class UserService {
     return this.toProfile(user);
   }
 
-  async updateProfile(userId: number, dto: UpdateProfileDTO): Promise<IUserProfile> {
+  async updateProfile(
+    userId: number,
+    dto: UpdateProfileDTO
+  ): Promise<IUserProfile> {
     const user = await this.findById(userId);
     if (!user) {
       throw new AuthError('用户不存在', 404);
@@ -160,7 +163,10 @@ export class UserService {
     };
   }
 
-  async updateStatus(userId: number, status: UserStatus): Promise<IUserProfile> {
+  async updateStatus(
+    userId: number,
+    status: UserStatus
+  ): Promise<IUserProfile> {
     const user = await this.findById(userId);
     if (!user) {
       throw new AuthError('用户不存在', 404);
